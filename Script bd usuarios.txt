@@ -1,0 +1,5 @@
+from users.models import CustomUser
+
+CustomUser.objects.all()
+user = CustomUser.objects.get(id=1)
+user.is_staff   # False → No es admin

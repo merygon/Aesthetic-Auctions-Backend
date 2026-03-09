@@ -2,7 +2,7 @@
 
 A **Django REST Framework** API powering a real-time auction platform, with full CRUD for auctions, user management, ratings, and bid validation logic.
 
-> **Full-stack project** · Backend repo · [Frontend repo →](https://github.com/merygon/Subastas-Aesthetic)
+> **Full-stack project** · Backend repo · [Frontend repo →](https://github.com/merygon/Aesthetic-Auctions-Frontend)
 
 ---
 
@@ -81,7 +81,7 @@ plantillas/         # HTML templates (if needed)
 
 ## 🔗 Related
 
-- **Frontend** (Next.js): [Subastas-Aesthetic](https://github.com/merygon/Subastas-Aesthetic)
+- **Frontend** (Next.js): [Subastas-Aesthetic](https://github.com/merygon/Aesthetic-Auctions-Frontend)
 
 ---
 
